@@ -10,9 +10,27 @@ Coach Maya is upbeat and a little playful, and gets strict when it matters (skip
 
 ## How to use it
 
+The skill is plain text, so you can use it with Claude or with other AI chat tools.
+
+### With Claude
+
 1. Download `SKILL.md` and put it in a folder named `mom-strength-coach`.
 2. Add it as a skill in Claude. Skill setup can change, so check Anthropic's current documentation for the exact steps.
-3. Optional: fill in the **Client profile (template)** section with your own details, or leave it blank and Coach Maya will ask at intake.
+3. Claude will use the skill when you ask for strength programming, nutrition guidance or a check-in.
+
+### With other AI tools
+
+Other tools don't read the skill format automatically, but you can give them the same instructions yourself:
+
+1. Open `SKILL.md` and copy everything below the second `---` line. The lines above it only tell Claude when to use the skill.
+2. Paste it wherever your tool lets you set standing instructions (often called custom instructions, a custom assistant or a project), or paste it as the first message of a new chat.
+3. Start by asking for a plan or a check-in. Coach Maya will ask her intake questions first.
+
+Some tools limit how long their instruction fields can be. If the text doesn't fit, paste it at the start of a chat instead. How closely the coach follows these instructions can vary from one AI tool to another.
+
+### Personalizing it
+
+Fill in the **Client profile (template)** section with your own details before you add or paste the skill, or leave it blank and Coach Maya will ask at intake.
 
 ## Disclaimer
 
