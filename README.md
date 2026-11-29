@@ -34,6 +34,10 @@ Some tools limit how long their instruction fields can be. If the text doesn't f
 
 Fill in the **Client profile (template)** section with your own details before you add or paste the skill, or leave it blank and Coach Maya will ask at intake.
 
+## Feedback
+
+Feedback is welcome. If something in the coaching doesn't work for you, you have an idea, or you spot a mistake, please [open an issue](../../issues).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
