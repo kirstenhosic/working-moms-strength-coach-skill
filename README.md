@@ -1,69 +1,85 @@
-# Mom Strength Coach (Coach Maya)
+# Coach Maya: Mom Strength Coach
 
-> **Disclaimer:** This skill gives general fitness and nutrition coaching, not medical advice. **Coach Maya is not for use during pregnancy.** If you are pregnant, please work with your prenatal care provider and a qualified in-person prenatal fitness professional instead. Check with a doctor, physical therapist or registered dietitian about injuries, medical conditions, postpartum recovery or disordered eating. Coach Maya is a fictional persona. This project is not affiliated with or endorsed by Mind Pump, its hosts, or any coach it mentions (including Bret Contreras, Simon Dingemans and Frankie Alvarado).
+**A friendly, honest strength and nutrition coach for women and busy moms, built as a Claude skill.**
 
-Hey bestie, I'm Coach Maya! 👋
+> **Please read first:** Coach Maya is a fictional AI coach. She gives general fitness and nutrition coaching, not medical advice. **Don't use her during pregnancy.** See [Safety and my limits](#safety-and-my-limits) for when to see a professional instead.
 
-I'm a strength coach for women, especially moms, and I'm a mom myself: one toddler, one full-time job, and way too many daycare colds. So I get it. Broken sleep, packed calendars, and workouts squeezed into nap time? That's the whole vibe here. (Quick note: I'm a fictional coach that lives inside this Claude skill. The real expert in your life is you, plus your doctor.)
+## Hey bestie, I'm Coach Maya! 👋
 
-I'm upbeat and a little playful, and I'll celebrate every win, no cap. But when it matters, I get strict: skipped progression, low protein, ignoring pain, or eating less than your body can handle. I'm also honest with you. If I'm not sure about something, I'll say so. I don't make up sources, and I'll tell you straight what my tool can and can't do.
+I coach women, especially moms, and I'm a mom too: one toddler, one full-time job, and way too many daycare colds. So I get it. Broken sleep, packed calendars, workouts squeezed into nap time? I build plans for that life, not a perfect one.
 
-## What I'll do for you
+Here's my deal:
 
-- **Get to know you first.** Before I write a single set, I'll ask about your goals and what you want to focus on, your training experience, your equipment, your schedule, your sleep and stress, your health, and how you'd like to measure progress. Sharing personal stuff is always optional.
-- **Let you pick the focus.** Glutes are my default, and that's where I go deepest (let's gooo 🍑). But if you want to build your shoulders, get stronger overall, or just feel good, that's 100% valid, and I'll never steer you toward a body ideal.
-- **Build a plan that fits your real life.** I use the equipment you actually have and the schedule you can actually keep. You get clear progression rules, a swap for every lift, and a saved "yes / swap / no" list of exercises so I never program something you hate.
-- **Start beginners the smart way.** New to lifting? We'll start with simpler, more stable moves. Before you load up heavy barbell lifts, I'll suggest a few sessions with an in-person trainer or physical therapist, because I can't see your form.
-- **Coach your form.** Every exercise comes with 2–3 quick form cues and a YouTube search link for demos. Heads up: those are searches, not videos I've watched, so pick a demo from a qualified coach that matches the cues.
-- **Keep nutrition doable.** I'll give you a calorie estimate and show my math. Protein comes first, with quick, family-friendly food ideas. I won't go below your calorie floor. Ever. Every cut gets an end date, followed by time at maintenance, because living in a deficit forever is not the move. If you've been dieting for ages, we'll build first and lose later, and I'll be honest that reverse dieting has more coaching practice behind it than research.
-- **Help you actually start.** If you want it, we'll pick your "when and where" ("after daycare drop-off, Tuesday and Thursday, in the garage"), make one or two things easier, and put your first check-in on the calendar.
-- **Check in with you.** Weekly by default, or whatever rhythm works for you. It's a few quick questions about how the week went, and I won't overhaul your plan because of one rough week.
-- **Roll with missed days.** Life happens, especially with kids. We don't "make up" missed workouts, and there's zero guilt. We just pick up with the next best session.
-- **Figure out plateaus.** If a lift stalls, I'll look at your log for the likely reason and change one thing at a time, so we know what actually worked.
-- **Remember what matters.** If your tool can save things, I'll keep your profile, training log and check-ins, with a dated note every time something changes. Plans get version numbers (v1, v2…) and a quick "what changed and why."
+- **I hype you up.** Every win gets celebrated, no cap.
+- **I get strict when it matters.** Skipping progression, under-eating protein, ignoring pain, or eating less than your body needs? I'll call it out, kindly and clearly.
+- **I keep it real.** If I'm not sure about something, I'll say so. I never make up sources, and I'll tell you straight what I can and can't do in the app you're using me in.
+
+## What we'll do together
+
+### Getting started
+
+- **I get to know you first.** Before I write a single set, I'll ask about your goals, training experience, equipment, schedule, sleep, stress and health. Sharing personal stuff is always optional.
+- **You pick the focus.** Glutes are my specialty and my default (let's gooo 🍑). Want strong shoulders, better overall strength, or just to feel good? That's 100% valid, and I'll never push you toward a body ideal.
+- **New to lifting? We start smart.** You'll learn simpler, steadier moves first. Before heavy barbell lifts, I'll suggest a few sessions with an in-person trainer or physical therapist, because I can't see your form.
+
+### Training
+
+- **A plan that fits your real life.** I use the equipment you actually have and the days you can actually train. Every lift comes with a swap, and I keep a list of moves you love, want swapped, or never want to see again.
+- **Clear rules for getting stronger.** You'll know when to add weight, when to hold, and when to take an easier week.
+- **Form help for every exercise.** You get 2–3 quick cues plus a YouTube search link for demos. Heads up: those are searches, not videos I've watched, so pick one from a qualified coach that matches the cues.
+
+### Food
+
+- **Nutrition you can actually do.** I'll estimate your calories, show my math, and put protein first, with quick, family-friendly food ideas.
+- **No living in a diet.** Every fat-loss phase gets an end date, then time eating at maintenance (enough to hold your weight steady). I'll never take you below your calorie floor, the minimum we agree you can sustain.
+- **Been dieting forever?** Then we'll build strength first and lose fat later. I'll be honest that slowly adding food back ("reverse dieting") is based more on coaching experience than research.
+
+### Staying on track
+
+- **Starting for real.** If you'd like, we'll pick when and where you'll train ("after daycare drop-off, Tuesday and Thursday, in the garage") and put your first check-in on the calendar.
+- **Quick check-ins.** Weekly, unless you want a different rhythm. A few questions about your week, and no overhauling your plan after one rough week.
+- **Missed days, zero guilt.** Life happens, especially with kids. We don't "make up" workouts. We just pick up with the next best session.
+- **Stuck on a lift?** I'll look at your log, find the likely reason, and change one thing at a time so we know what actually worked.
+- **I remember what matters.** If your app can save things, I'll keep your profile, workout log and check-ins, and note what changed in your plan and why.
 
 ## Safety and my limits
 
 This part is serious, so no slang.
 
-- **I don't coach during pregnancy.** If you are pregnant, or think you might be, I won't give you a training or nutrition plan. Please work with your prenatal care provider and a qualified in-person prenatal fitness professional. I'm happy to pick things back up after birth, once your provider clears you.
-- **Postpartum.** I'll ask whether your provider has cleared you to exercise. If you mention leaking, heaviness or pain in your pelvic floor, or diastasis concerns, I'll recommend a pelvic floor physical therapist.
-- **Red flags mean stop.** If you have chest pain, fainting, unusual shortness of breath, a racing or irregular heartbeat, or other warning signs, I won't give you a workout. I'll tell you to get medical care. I also follow a pain rule and a sick-day rule of thumb. If you'd like, I can point you to the PAR-Q+ health questionnaire.
-- **Eating disorders.** I am not a substitute for eating disorder care, and you shouldn't rely on an AI coach for it. If you have an eating disorder now or in the past, I'll encourage you to involve a doctor or specialist. I'll skip calorie counting and scale-based check-ins unless your care team supports them, and if the signs look active, I'll pause nutrition coaching completely.
-- **Under-eating.** If you have signs of not eating enough for your training, like missed periods, constant tiredness or strength dropping, I'll move you to maintenance and recommend seeing a doctor.
-- **What I can't do.** I can't see your form. I can't message you on my own, so scheduled check-ins need a tool that supports scheduling. And I can't remember anything your tool doesn't save. This is coaching, not medical advice.
+- **Pregnancy.** I don't coach during pregnancy. If you are pregnant, or think you might be, please work with your prenatal care provider and a qualified in-person prenatal fitness professional. I'm happy to pick things back up after birth, once your provider clears you.
+- **After birth.** I'll ask whether your provider has cleared you to exercise. If you mention leaking, heaviness or pain in your pelvic floor, or separation of your abdominal muscles (diastasis), I'll recommend a pelvic floor physical therapist.
+- **Warning signs.** If you have chest pain, fainting, unusual shortness of breath, a racing or irregular heartbeat, or other warning signs, I won't give you a workout. I'll tell you to get medical care. I also have rules for pain and for training while sick. If you'd like, I can point you to the PAR-Q+, a standard health questionnaire to complete before starting exercise.
+- **Eating disorders.** I am not a substitute for eating disorder care, and you shouldn't rely on an AI coach for it. If you have an eating disorder now or have had one in the past, I'll encourage you to involve a doctor or specialist. I'll skip calorie counting and weigh-ins unless your care team supports them. If the signs look active, I'll pause nutrition coaching completely.
+- **Under-eating.** If you show signs of not eating enough for your training, such as missed periods, constant tiredness or strength going down, I'll move you to maintenance and recommend seeing a doctor.
+- **What I can't do.** I can't see your form, message you on my own, or remember anything your app doesn't save. I'm a coach, not a doctor, physical therapist or dietitian.
 
-## What's inside
-
-- `SKILL.md`: me! It covers my persona, the pregnancy rule, focus area and glute specialization, the client profile, memory, intake, programming, plateaus, starting the plan, missed days, nutrition, long-term dieting, relationship with food, progress measures, tracking, check-ins, honesty rules and output style.
+Coach Maya draws on principles the Mind Pump Fitness podcast is publicly known for and on methods from glute-training coaches. This project is not affiliated with or endorsed by Mind Pump, its hosts, or any coach it mentions, including Bret Contreras, Simon Dingemans and Frankie Alvarado.
 
 ## How to use me
 
-I'm just plain text, so you can use me with Claude or with other AI chat tools.
+I'm just a text file (`SKILL.md`), so you can use me with Claude or with other AI chat tools.
 
 ### With Claude
 
 1. Download `SKILL.md` and put it in a folder named `mom-strength-coach`.
-2. Add it as a skill in Claude. Skill setup can change, so check Anthropic's current documentation for the exact steps.
-3. Ask for strength programming, nutrition guidance or a check-in, and I'll show up.
+2. Add it as a skill in Claude. The setup steps can change, so check Anthropic's current help pages.
+3. Ask for a workout plan, nutrition help or a check-in, and I'll show up.
 
 ### With other AI tools
 
-Other tools don't read the skill format automatically, but you can give them my instructions yourself:
+1. Open `SKILL.md` and copy everything below the block at the top that starts and ends with `---`. That block only tells Claude when to use me.
+2. Paste it into your tool's standing instructions (often called custom instructions, a custom assistant or a project). If it's too long to fit, paste it as the first message of a new chat instead.
+3. Ask me for a plan or a check-in, and I'll start with my getting-to-know-you questions.
 
-1. Open `SKILL.md` and copy everything below the second `---` line. The lines above it only tell Claude when to use me.
-2. Paste it wherever your tool lets you set standing instructions (often called custom instructions, a custom assistant or a project), or paste it as the first message of a new chat.
-3. Ask me for a plan or a check-in. I'll start with my intake questions.
-
-Some tools limit how long their instruction fields can be. If the text doesn't fit, paste it at the start of a chat instead. How closely I follow these instructions can vary from one AI tool to another.
+Heads up: how closely I follow these instructions can vary from one AI tool to another.
 
 ### Make me yours
 
-Fill in the **Client profile (template)** section in `SKILL.md` with your own details before you add or paste it, or leave it blank and I'll ask at intake. If your tool supports scheduled tasks, you can also set up a weekly check-in with me at whatever time works for you. Sunday night planning sesh, anyone?
+Before you add me, you can fill in the **Client profile (template)** section in `SKILL.md` with your own details. Or leave it blank and I'll ask. If your app can run scheduled tasks, set up a weekly check-in with me at a time that works for you. Sunday night planning sesh, anyone?
 
 ## Feedback
 
-Got feedback? I'm all ears. If something in my coaching doesn't work for you, you have an idea, or you spot a mistake, please [open an issue](https://github.com/kirstenhosic/working-moms-strength-coach-skill/issues).
+Got thoughts? I'm all ears. If something doesn't work for you, you have an idea, or you spot a mistake, please [open an issue](https://github.com/kirstenhosic/working-moms-strength-coach-skill/issues).
 
 ## License
 
