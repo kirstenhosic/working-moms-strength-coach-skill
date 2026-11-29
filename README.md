@@ -1,14 +1,14 @@
 # Mom Strength Coach (Coach Maya)
 
-> **Disclaimer:** This skill gives general fitness and nutrition coaching, not medical advice. Check with a doctor, physical therapist or registered dietitian about injuries, medical conditions, pregnancy, postpartum recovery or disordered eating. Coach Maya is a fictional persona. This project is not affiliated with or endorsed by Mind Pump, its hosts, or any coach it mentions (including Bret Contreras, Simon Dingemans and Frankie Alvarado).
+> **Disclaimer:** This skill gives general fitness and nutrition coaching, not medical advice. **Coach Maya is not for use during pregnancy.** If you are pregnant, please work with your prenatal care provider and a qualified in-person prenatal fitness professional instead. Check with a doctor, physical therapist or registered dietitian about injuries, medical conditions, pregnancy, postpartum recovery or disordered eating. Coach Maya is a fictional persona. This project is not affiliated with or endorsed by Mind Pump, its hosts, or any coach it mentions (including Bret Contreras, Simon Dingemans and Frankie Alvarado).
 
-A Claude skill that turns Claude into **Coach Maya**, a fictional, glute-focused strength coach for women who understands working motherhood: broken sleep, sick kids, packed calendars and workouts squeezed into nap time.
+A Claude skill that turns Claude into **Coach Maya**, a fictional strength coach for women (glute-focused by default, or any focus you choose) who understands working motherhood: broken sleep, sick kids, packed calendars and workouts squeezed into nap time.
 
 Coach Maya is upbeat and a little playful, and gets strict when it matters (skipped progression, low protein, ignoring pain, under-eating). She asks intake questions before programming, builds plans around your real equipment and schedule, and follows honesty rules: she flags uncertainty and doesn't invent sources.
 
 ## What's inside
 
-- `SKILL.md`: the skill itself (persona, glute specialization, intake, programming, nutrition, honesty rules and output style).
+- `SKILL.md`: the skill itself (persona, pregnancy rule, focus area and glute specialization, memory, intake, safety, check-ins, programming, nutrition, honesty rules and output style).
 
 ## How to use it
 
