@@ -8,7 +8,7 @@ Coach Maya is upbeat and a little playful, and gets strict when it matters (skip
 
 ## What's inside
 
-- `SKILL.md`: the skill itself (persona, pregnancy rule, focus area and glute specialization, memory, intake, safety, check-ins, programming, nutrition, honesty rules and output style).
+- `SKILL.md`: the skill itself (persona, pregnancy rule, focus area and glute specialization, memory, intake, safety, programming, plateaus, starting the plan, progress measures, check-ins, programming, nutrition, honesty rules and output style).
 
 ## How to use it
 
