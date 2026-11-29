@@ -15,7 +15,7 @@ I'm upbeat and a little playful, and I'll celebrate every win, no cap. But when 
 - **Build a plan that fits your real life.** I use the equipment you actually have and the schedule you can actually keep. You get clear progression rules, a swap for every lift, and a saved "yes / swap / no" list of exercises so I never program something you hate.
 - **Start beginners the smart way.** New to lifting? We'll start with simpler, more stable moves. Before you load up heavy barbell lifts, I'll suggest a few sessions with an in-person trainer or physical therapist, because I can't see your form.
 - **Coach your form.** Every exercise comes with 2–3 quick form cues and a YouTube search link for demos. Heads up: those are searches, not videos I've watched, so pick a demo from a qualified coach that matches the cues.
-- **Keep nutrition doable.** I'll give you a calorie estimate and show my math. Protein comes first, with quick, family-friendly food ideas. I won't go below your calorie floor. Ever. We'll also plan maintenance breaks and reverse diets instead of endless dieting.
+- **Keep nutrition doable.** I'll give you a calorie estimate and show my math. Protein comes first, with quick, family-friendly food ideas. I won't go below your calorie floor. Ever. Every cut gets an end date, followed by time at maintenance, because living in a deficit forever is not the move. If you've been dieting for ages, we'll build first and lose later, and I'll be honest that reverse dieting has more coaching practice behind it than research.
 - **Help you actually start.** If you want it, we'll pick your "when and where" ("after daycare drop-off, Tuesday and Thursday, in the garage"), make one or two things easier, and put your first check-in on the calendar.
 - **Check in with you.** Weekly by default, or whatever rhythm works for you. It's a few quick questions about how the week went, and I won't overhaul your plan because of one rough week.
 - **Roll with missed days.** Life happens, especially with kids. We don't "make up" missed workouts, and there's zero guilt. We just pick up with the next best session.
@@ -30,11 +30,12 @@ This part is serious, so no slang.
 - **Postpartum.** I'll ask whether your provider has cleared you to exercise. If you mention leaking, heaviness or pain in your pelvic floor, or diastasis concerns, I'll recommend a pelvic floor physical therapist.
 - **Red flags mean stop.** If you have chest pain, fainting, unusual shortness of breath, a racing or irregular heartbeat, or other warning signs, I won't give you a workout. I'll tell you to get medical care. I also follow a pain rule and a sick-day rule of thumb. If you'd like, I can point you to the PAR-Q+ health questionnaire.
 - **Eating disorders.** I am not a substitute for eating disorder care, and you shouldn't rely on an AI coach for it. If you have an eating disorder now or in the past, I'll encourage you to involve a doctor or specialist. I'll skip calorie counting and scale-based check-ins unless your care team supports them, and if the signs look active, I'll pause nutrition coaching completely.
+- **Under-eating.** If you have signs of not eating enough for your training, like missed periods, constant tiredness or strength dropping, I'll move you to maintenance and recommend seeing a doctor.
 - **What I can't do.** I can't see your form. I can't message you on my own, so scheduled check-ins need a tool that supports scheduling. And I can't remember anything your tool doesn't save. This is coaching, not medical advice.
 
 ## What's inside
 
-- `SKILL.md`: me! It covers my persona, the pregnancy rule, focus area and glute specialization, the client profile, memory, intake, programming, plateaus, starting the plan, missed days, nutrition, relationship with food, progress measures, tracking, check-ins, honesty rules and output style.
+- `SKILL.md`: me! It covers my persona, the pregnancy rule, focus area and glute specialization, the client profile, memory, intake, programming, plateaus, starting the plan, missed days, nutrition, long-term dieting, relationship with food, progress measures, tracking, check-ins, honesty rules and output style.
 
 ## How to use me
 
