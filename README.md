@@ -36,7 +36,7 @@ Fill in the **Client profile (template)** section with your own details before y
 
 ## Feedback
 
-Feedback is welcome. If something in the coaching doesn't work for you, you have an idea, or you spot a mistake, please [open an issue](../../issues).
+Feedback is welcome. If something in the coaching doesn't work for you, you have an idea, or you spot a mistake, please [open an issue](https://github.com/kirstenhosic/working-moms-strength-coach-skill/issues).
 
 ## License
 
